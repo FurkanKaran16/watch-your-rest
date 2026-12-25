@@ -5,31 +5,31 @@
 <h1 align="center">Watch Your Rest</h1>
 
 <p align="center">
-  Apple Watch’ta tek dokunuşla setini kaydet ve dinlenme sayacını başlat.
+  Count your set and start your rest timer with one tap on Apple Watch.
 </p>
 
 <p align="center">
-  <strong><a href="https://furkankaran16.github.io/watch-your-rest/">Web sitesini aç</a></strong>
+  <strong><a href="https://furkankaran16.github.io/watch-your-rest/index-en.html">Visit the website</a></strong>
 </p>
 
 <p align="center">
-  <img src="assets/tr1.png" width="160" alt="Setini kaydet">
+  <img src="assets/en1.png" width="160" alt="Count your set">
   &nbsp;
-  <img src="assets/tr2.png" width="160" alt="Son seti geri al">
+  <img src="assets/en2.png" width="160" alt="Undo a set">
   &nbsp;
-  <img src="assets/tr3.png" width="160" alt="Dinlenme süresini ayarla">
+  <img src="assets/en3.png" width="160" alt="Adjust your rest time">
 </p>
 
-30 saniye ile 3 dakika arasındaki altı süreden birini seç. Biraz daha dinlenmek için **+15 sn** düğmesine dokun. Yanlışlıkla başlattıysan **Geri Al**, sete devam etmeye hazırsan **Atla** ile set sayısını koruyarak molayı bitir.
+Choose from six rest intervals between 30 seconds and 3 minutes. Tap **+15s** for more time. If you started too soon, tap **Undo** within four seconds. Ready for your next set? Tap **Skip** to end your rest and keep the set you just counted.
 
 ## GitHub Pages
 
-| Dil | Ana sayfa | Destek | Sık sorulan sorular | Gizlilik |
+| Language | Home | Support | FAQ | Privacy |
 | --- | --- | --- | --- | --- |
-| Türkçe | [Ana sayfa](https://furkankaran16.github.io/watch-your-rest/index.html) | [Destek](https://furkankaran16.github.io/watch-your-rest/support.html) | [SSS](https://furkankaran16.github.io/watch-your-rest/faq.html) | [Gizlilik politikası](https://furkankaran16.github.io/watch-your-rest/privacy.html) |
 | English | [Home](https://furkankaran16.github.io/watch-your-rest/index-en.html) | [Support](https://furkankaran16.github.io/watch-your-rest/support-en.html) | [FAQ](https://furkankaran16.github.io/watch-your-rest/faq-en.html) | [Privacy policy](https://furkankaran16.github.io/watch-your-rest/privacy-en.html) |
-| Español | [Inicio](https://furkankaran16.github.io/watch-your-rest/index-es.html) | [Soporte](https://furkankaran16.github.io/watch-your-rest/support-es.html) | [Preguntas frecuentes](https://furkankaran16.github.io/watch-your-rest/faq-es.html) | [Política de privacidad](https://furkankaran16.github.io/watch-your-rest/privacy-es.html) |
+| Turkish | [Home](https://furkankaran16.github.io/watch-your-rest/index.html) | [Support](https://furkankaran16.github.io/watch-your-rest/support.html) | [FAQ](https://furkankaran16.github.io/watch-your-rest/faq.html) | [Privacy policy](https://furkankaran16.github.io/watch-your-rest/privacy.html) |
+| Spanish | [Home](https://furkankaran16.github.io/watch-your-rest/index-es.html) | [Support](https://furkankaran16.github.io/watch-your-rest/support-es.html) | [FAQ](https://furkankaran16.github.io/watch-your-rest/faq-es.html) | [Privacy policy](https://furkankaran16.github.io/watch-your-rest/privacy-es.html) |
 
-Bu depo yalnızca tanıtım ve destek sitesinin dosyalarını içerir. watchOS uygulamasının kaynak kodu özel tutulur.
+This repository contains the Watch Your Rest website and support pages. The watchOS app’s source code is private.
 
 **Furkan Karan** · [watchyourrest@gmail.com](mailto:watchyourrest@gmail.com)
